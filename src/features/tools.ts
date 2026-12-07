@@ -1,0 +1,28 @@
+import {
+  MousePointer2,
+  SquareDashed,
+  Lasso,
+  Crop,
+  Pipette,
+  Paintbrush,
+  Eraser,
+  Blend,
+  Type,
+  RectangleHorizontal,
+  Hand,
+  ZoomIn,
+} from 'lucide-react'
+export const toolset = [
+  { id: 'move', name: 'Перемещение', key: 'V', icon: MousePointer2 },
+  { id: 'select', name: 'Выделение', key: 'M', icon: SquareDashed },
+  { id: 'lasso', name: 'Лассо', key: 'L', icon: Lasso },
+  { id: 'crop', name: 'Кадрирование', key: 'C', icon: Crop },
+  { id: 'picker', name: 'Пипетка', key: 'I', icon: Pipette },
+  { id: 'brush', name: 'Кисть', key: 'B', icon: Paintbrush },
+  { id: 'eraser', name: 'Ластик', key: 'E', icon: Eraser },
+  { id: 'gradient', name: 'Градиент', key: 'G', icon: Blend },
+  { id: 'text', name: 'Текст', key: 'T', icon: Type },
+  { id: 'shape', name: 'Прямоугольник', key: 'U', icon: RectangleHorizontal },
+  { id: 'hand', name: 'Рука', key: 'H', icon: Hand },
+  { id: 'zoom', name: 'Масштаб', key: 'Z', icon: ZoomIn },
+] as const

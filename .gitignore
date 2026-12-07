@@ -1,0 +1,17 @@
+node_modules
+dist
+storybook-static
+.git
+.agents
+.aws
+.codex
+.env*
+scratch
+shared
+library-files
+test-results
+playwright-report
+*.tgz
+!.env.example
+
+dist-pages

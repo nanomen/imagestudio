@@ -1,0 +1,15 @@
+services:
+  editor:
+    build: .
+    ports:
+      - '${BIND_ADDRESS:-0.0.0.0}:${APP_PORT:-3000}:3000'
+    environment:
+      AI_BASE_URL: ${AI_BASE_URL:-https://api.openai.com/v1}
+      AI_MODEL: ${AI_MODEL:-gpt-image-1}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_ACCESS_TOKEN: ${AI_ACCESS_TOKEN:-}
+    restart: unless-stopped
+    read_only: true
+    init: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
